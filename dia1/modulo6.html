@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curso Blender - Día 1: Módulo 6</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <header>
+            <p class="subtitle">DÍA 1 - MÓDULO 6</p>
+            <h1>Modo Edición (Edit Mode)</h1>
+        </header>
+
+        <section class="intro-section">
+
+            <article class="card">
+                <h2>6. Entrando en Materia</h2>
+                <p>
+                    Hasta ahora solo hemos movido "Cajas". En <strong>Edit Mode</strong> (Tecla TAB), entramos DENTRO de
+                    la caja para modificar su estructura. Es la diferencia entre mover una casa de lugar y remodelar la
+                    cocina.
+                </p>
+                <div style="margin-top:20px; text-align: center;">
+                    <img src="../assets/Modoeditar.png" alt="Edit Mode vs Object Mode" class="img-fluid"
+                        style="max-height: 300px; object-fit: contain;">
+                </div>
+            </article>
+
+            <!-- Selection Modes -->
+            <article class="card" style="margin-top: 40px;">
+                <h2>¿Qué podemos seleccionar?</h2>
+                <p>
+                    Una vez dentro, tu objeto se descompone en 3 elementos básicos (1, 2, 3 en el teclado superior):
+                </p>
+
+                <div class="tools-grid">
+
+                    <!-- Vertex -->
+                    <div class="tool-card">
+                        <img src="../assets/ModoeditarVortex.png" alt="Selección de Vértices">
+                        <div>
+                            <h3>1. Vértices (Vertex)</h3>
+                            <p>Son los "puntos" de las esquinas. La unidad más pequeña. Mueves uno y deformas la
+                                estructura en pico.</p>
+                        </div>
+                    </div>
+
+                    <!-- Edge -->
+                    <div class="tool-card">
+                        <img src="../assets/ModoeditarFilo.png" alt="Selección de Bordes">
+                        <div>
+                            <h3>2. Bordes (Edge)</h3>
+                            <p>Son las "líneas" que conectan dos vértices. Imagina que son los alambres del objeto.</p>
+                        </div>
+                    </div>
+
+                    <!-- Face -->
+                    <div class="tool-card">
+                        <img src="../assets/ModoeditarCara.png" alt="Selección de Caras">
+                        <div>
+                            <h3>3. Caras (Face)</h3>
+                            <p>Son los "planos" rellenos formados por 3 o más bordes. Es lo que normalmente vemos y
+                                texturizamos.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </article>
+
+            <!-- Edit Tools -->
+            <article class="card" style="margin-top: 40px;">
+                <h2>Herramientas de Modelado</h2>
+                <p>
+                    La magia ocurre aquí. Estas son las 4 operaciones sagradas del modelado 3D:
+                </p>
+
+                <div class="tools-grid">
+
+                    <!-- Extrude -->
+                    <div class="tool-card">
+                        <img src="../assets/extruirregion.png" alt="Extrusión">
+                        <div>
+                            <h3>Extruir (Extrude)</h3>
+                            <p>La reina del 3D. Crea nueva geometría "sacando" una cara hacia afuera. <br> <small
+                                    style="color: var(--accent);">Atajo: E</small></p>
+                        </div>
+                    </div>
+
+                    <!-- Inset -->
+                    <div class="tool-card">
+                        <img src="../assets/insertarcaras.png" alt="Insertar Caras">
+                        <div>
+                            <h3>Insertar Caras (Inset)</h3>
+                            <p>Crea una cara más pequeña dentro de la seleccionada. Como el marco de un cuadro. <br>
+                                <small style="color: var(--accent);">Atajo: I</small></p>
+                        </div>
+                    </div>
+
+                    <!-- Bevel -->
+                    <div class="tool-card">
+                        <img src="../assets/Bevel.png" alt="Biselado">
+                        <div>
+                            <h3>Biselar (Bevel)</h3>
+                            <p>Suaviza los bordes duros creando un chaflán. Nada en el mundo real tiene bordes perfectos
+                                de 90°. <br> <small style="color: var(--accent);">Atajo: Ctrl + B</small></p>
+                        </div>
+                    </div>
+
+                    <!-- Loop Cut -->
+                    <div class="tool-card">
+                        <img src="../assets/Corte.png" alt="Cortar Bucle">
+                        <div>
+                            <h3>Cortar Bucle (Loop Cut)</h3>
+                            <p>Agrega nuevos anillos de bordes para darte más geometría donde la necesitas. <br> <small
+                                    style="color: var(--accent);">Atajo: Ctrl + R</small></p>
+                        </div>
+                    </div>
+
+                </div>
+            </article>
+
+            <!-- Final Completion -->
+            <article class="card main-download"
+                style="margin-top: 40px; background: linear-gradient(135deg, #2d2d2d, #1a1a1a); border-color: var(--accent);">
+                <div style="text-align: center;">
+                    <i class="fas fa-trophy" style="font-size: 3rem; color: #f1c40f; margin-bottom: 20px;"></i>
+                    <h2>¡Fin de la Lección!</h2>
+                    <p>
+                        Ahora sí. Has dominado la interfaz, los modos de vista y las bases del modelado.<br>
+                        Tu viaje como artista 3D acaba de comenzar.
+                    </p>
+                    <a href="modulo1.html" class="btn" style="margin-top: 20px;">
+                        <i class="fas fa-home"></i> Volver al Inicio
+                    </a>
+                </div>
+            </article>
+
+        </section>
+
+        <nav class="nav-controls" style="justify-content: space-between;">
+            <a href="modulo5.html" class="btn" style="background: #444;">
+                <i class="fas fa-arrow-left"></i> Anterior
+            </a>
+            <!-- Fin real -->
+        </nav>
+
+    </div>
+
+</body>
+
+</html>

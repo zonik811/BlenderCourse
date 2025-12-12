@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curso Blender - Día 1: Módulo 5</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <header>
+            <p class="subtitle">DÍA 1 - EL FINAL</p>
+            <h1>Herramientas del Viewport</h1>
+        </header>
+
+        <section class="intro-section">
+
+            <article class="card">
+                <h2>5. Tu Caja de Herramientas</h2>
+                <p>
+                    Para manipular el mundo, necesitas herramientas. Estas son las esenciales que encontrarás en la
+                    barra lateral izquierda (Tecla T):
+                </p>
+
+                <div class="tools-grid">
+
+                    <!-- Select -->
+                    <div class="tool-card">
+                        <img src="../assets/Seleccionar.png" alt="Herramienta Seleccionar">
+                        <div>
+                            <h3>Seleccionar (Select Box)</h3>
+                            <p>Tu herramienta por defecto. Arrastra para crear un recuadro y seleccionar múltiples
+                                objetos.</p>
+                        </div>
+                    </div>
+
+                    <!-- Cursor -->
+                    <div class="tool-card">
+                        <div
+                            style="width: 50px; height: 50px; display: flex; align-items: center; justify-content: center; background: rgba(255,255,255,0.1); border-radius: 50%;">
+                            <i class="fas fa-crosshairs" style="font-size: 1.5rem; color: #fff;"></i>
+                        </div>
+                        <div>
+                            <h3>Cursor 3D</h3>
+                            <p>Marca el punto exacto donde aparecerán los nuevos objetos que crees (Shift + A).</p>
+                        </div>
+                    </div>
+
+                    <!-- Move -->
+                    <div class="tool-card">
+                        <img src="../assets/Mover.png" alt="Herramienta Mover">
+                        <div>
+                            <h3>Mover (Move)</h3>
+                            <p>Muestra flechas para desplazar objetos en los ejes X, Y, Z. <br> <small
+                                    style="color: var(--accent);">Atajo: G (Grab)</small></p>
+                        </div>
+                    </div>
+
+                    <!-- Rotate -->
+                    <div class="tool-card">
+                        <img src="../assets/Rotar.png" alt="Herramienta Rotar">
+                        <div>
+                            <h3>Rotar (Rotate)</h3>
+                            <p>Muestra esferas para girar objetos. <br> <small style="color: var(--accent);">Atajo: R
+                                    (Rotate)</small></p>
+                        </div>
+                    </div>
+
+                    <!-- Scale -->
+                    <div class="tool-card">
+                        <img src="../assets/Escalar.png" alt="Herramienta Escalar">
+                        <div>
+                            <h3>Escalar (Scale)</h3>
+                            <p>Muestra cubos para cambiar el tamaño del objeto. <br> <small
+                                    style="color: var(--accent);">Atajo: S (Scale)</small></p>
+                        </div>
+                    </div>
+
+                    <!-- Transform -->
+                    <div class="tool-card">
+                        <img src="../assets/Transformar.png" alt="Herramienta Transformar">
+                        <div>
+                            <h3>Transformar</h3>
+                            <p>¡El "Todo en Uno"! Combina Mover, Rotar y Escalar en un solo gizmo. Útil pero puede
+                                saturar la vista.</p>
+                        </div>
+                    </div>
+
+                    <!-- Annotate -->
+                    <div class="tool-card">
+                        <img src="../assets/Escribir.png" alt="Herramienta Anotar">
+                        <div>
+                            <h3>Anotar (Annotate)</h3>
+                            <p>Te permite dibujar notas o flechas en la pantalla (como un marcador de pizarra) para
+                                explicar algo.</p>
+                        </div>
+                    </div>
+
+                    <!-- Measure -->
+                    <div class="tool-card">
+                        <img src="../assets/Medir.png" alt="Herramienta Medir">
+                        <div>
+                            <h3>Medir (Measure)</h3>
+                            <p>una regla digital. Haz clic y arrastra para medir la distancia real entre dos puntos.</p>
+                        </div>
+                    </div>
+
+                    <!-- Add Cube -->
+                    <div class="tool-card">
+                        <img src="../assets/AgregarFigura.png" alt="Herramienta Agregar Cubo">
+                        <div>
+                            <h3>Agregar Cubo (Add Cube)</h3>
+                            <p>Te permite dibujar y crear primitivas (cubos, conos) directamente en la superficie de
+                                otros objetos.</p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </article>
+
+            <!-- Viewport Shading Modes -->
+            <article class="card" style="margin-top: 40px;">
+                <h2>Modos de Visualización (Shading)</h2>
+                <p>
+                    Arriba a la derecha encontrarás 4 esferas que cambian cómo ves el mundo. Es vital saber cuándo usar
+                    cada una:
+                </p>
+
+                <div class="tools-grid">
+
+                    <!-- Wireframe -->
+                    <div class="tool-card">
+                        <img src="../assets/VistaWireframe.png" alt="Vista Wireframe">
+                        <div>
+                            <h3>Wireframe (Alambres)</h3>
+                            <p>Ves la estructura interna. Ideal para seleccionar vértices ocultos o entender la
+                                topología. <br> <small style="color: var(--accent);">Atajo: Shift + Z</small></p>
+                        </div>
+                    </div>
+
+                    <!-- Solid -->
+                    <div class="tool-card">
+                        <img src="../assets/VistaSolid.png" alt="Vista Sólida">
+                        <div>
+                            <h3>Solid (Sólido)</h3>
+                            <p>La vista por defecto. Rápida, eficiente y gris. Se usa para modelar sin distracciones de
+                                luces o texturas. <br> <small style="color: var(--accent);">Atajo: Z (Menú Pie)</small>
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Material Preview -->
+                    <div class="tool-card">
+                        <img src="../assets/VistaMaterial.png" alt="Vista Material">
+                        <div>
+                            <h3>Material Preview</h3>
+                            <p>Muestra texturas y colores básicos con una iluminación falsa. Perfecto para pintar
+                                texturas o ver colores rápidos.</p>
+                        </div>
+                    </div>
+
+                    <!-- Rendered -->
+                    <div class="tool-card">
+                        <img src="../assets/VistaRender.png" alt="Vista Render">
+                        <div>
+                            <h3>Rendered (Render)</h3>
+                            <p>La verdad de la milanesa. Calcula luces reales, sombras y rebotes de luz. Es la más lenta
+                                pero muestra el resultado final.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </article>
+
+            <!-- Next Module Teaser -->
+            <article class="card" style="margin-top: 40px; border-color: var(--accent);">
+                <div style="text-align: center;">
+                    <h2>¡Un último esfuerzo!</h2>
+                    <p>
+                        Ya sabes mover objetos. Ahora vamos a aprender a <strong>modificar su forma</strong>.
+                    </p>
+                </div>
+            </article>
+
+        </section>
+
+        <nav class="nav-controls" style="justify-content: space-between;">
+            <a href="modulo4.html" class="btn" style="background: #444;">
+                <i class="fas fa-arrow-left"></i> Anterior
+            </a>
+            <a href="modulo6.html" class="btn">
+                Siguiente Módulo <i class="fas fa-arrow-right"></i>
+            </a>
+        </nav>
+
+    </div>
+
+</body>
+
+</html>

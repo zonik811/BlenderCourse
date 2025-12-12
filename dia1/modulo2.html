@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curso Blender - Día 1: Módulo 2</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <header>
+            <p class="subtitle">DÍA 1 - MÓDULO 2</p>
+            <h1>Configuración e Interfaz</h1>
+        </header>
+
+        <section class="intro-section">
+
+            <!-- Step 1: Config -->
+            <article class="card">
+                <h2>1. Primer Inicio</h2>
+                <p>
+                    Al abrir Blender por primera vez, verás esta ventana de bienvenida ("Splash Screen").
+                </p>
+                <br>
+                <img src="../assets/Imagen1.png" alt="Pantalla de inicio de Blender" class="img-fluid">
+                <p>
+                    <strong>Recomendación:</strong> Configura el idioma a <strong>Español</strong> (si lo prefieres) y
+                    haz clic en
+                    <em style="color: var(--accent);">"Save New Settings"</em> o simplemente dale a "Continuar".
+                </p>
+            </article>
+
+            <!-- Step 2: Interface -->
+            <article class="card">
+                <h2>2. Secciones Principales</h2>
+                <p>
+                    Blender puede parecer intimidante, pero se divide en áreas lógicas. Observa la siguiente imagen
+                    marcada por colores:
+                </p>
+                <br>
+                <img src="../assets/Imagen2_SeccionesPrincipales.png" alt="Secciones de Blender" class="img-fluid">
+
+                <div class="card highlight-card border-yellow">
+                    <h3><i class="fas fa-cube" style="color: #f1c40f;"></i> Área 3D Viewport (Amarillo)</h3>
+                    <p style="font-size: 0.95rem;">
+                        Es tu espacio de trabajo principal. Aquí es donde modelas, esculpes, animas y visualizas tu
+                        escena en 3D.
+                        Más adelante profundizaremos en cómo navegar y trabajar aquí.
+                    </p>
+                </div>
+
+                <div class="card highlight-card border-green">
+                    <h3><i class="fas fa-list-ul" style="color: #2ecc71;"></i> Listado / Outliner (Verde)</h3>
+                    <p>
+                        Piénsalo como el "Explorador de Archivos" de tu escena. Es vital para mantener el orden.
+                    </p>
+                    <ul style="margin-top: 10px; color: var(--text-muted); font-size: 0.95rem;">
+                        <li><strong>Jerarquía Total:</strong> Muestra absolutamente todo lo que existe en tu escena
+                            (Luces, Cámaras, Objetos, Huesos).</li>
+                        <li><strong>Colecciones (Collections):</strong> Son como "carpetas". Puedes agrupar objetos (ej:
+                            "Muebles", "Personajes") para organizarlos mejor.</li>
+                        <li><strong>Visibilidad (El Ojo):</strong> El ícono del ojo te permite ocultar cosas
+                            temporalmente del Viewport sin borrarlas.</li>
+                        <li><strong>Restricciones de Selección:</strong> Puedes hacer que ciertos objetos no sean
+                            seleccionables para no moverlos por error (como un fondo).</li>
+                        <li><strong>Búsqueda:</strong> Cuando tengas 100 objetos, la barra de búsqueda en la parte
+                            superior del Outliner será tu mejor amiga.</li>
+                    </ul>
+                </div>
+
+                <div class="card highlight-card border-blue">
+                    <h3><i class="fas fa-sliders-h" style="color: #3498db;"></i> Propiedades (Azul)</h3>
+                    <p>
+                        El cerebro técnico de Blender. Este panel vertical cambia sus pestañas según lo que tengas
+                        seleccionado, pero las más importantes son:
+                    </p>
+                    <ul style="margin-top: 10px; color: var(--text-muted); font-size: 0.95rem;">
+                        <li><strong><i class="fas fa-camera"></i> Render Properties (Cámara):</strong> Aquí eliges el
+                            motor de renderizado. <em>Cycles</em> para realismo máximo (lento) o <em>Eevee</em> para
+                            velocidad en tiempo real (como un videojuego).</li>
+                        <li><strong><i class="fas fa-print"></i> Output Properties (Impresora):</strong> Define el
+                            tamaño de tu imagen (ej: 1920x1080) y el formato (PNG, MP4).</li>
+                        <li><strong><i class="fas fa-wrench"></i> Modifiers (Llave Inglesa):</strong> ¡La magia de
+                            Blender! Permite aplicar efectos no destructivos, como suavizar bordes (Subdivision) o crear
+                            espejos (Mirror).</li>
+                        <li><strong><i class="fas fa-globe-americas"></i> World Properties (Mundo):</strong> Controla la
+                            iluminación global y el color de fondo del entorno.</li>
+                        <li><strong><i class="fas fa-circle" style="color: #ff5555;"></i> Material Properties (Esfera
+                                Roja):</strong> Aquí decides de qué está hecho tu objeto: ¿Es metal? ¿Plástico? ¿Vidrio?
+                            Controlas el color, brillo y rugosidad.</li>
+                        <li><strong><i class="fas fa-vector-square" style="color: orange;"></i> Object Properties
+                                (Cuadrado Naranja):</strong> Coordenadas exactas (X, Y, Z) de posición, rotación y
+                            escala de tu objeto.</li>
+                    </ul>
+                </div>
+            </article>
+
+        </section>
+
+        <nav class="nav-controls" style="justify-content: space-between;">
+            <a href="modulo1.html" class="btn" style="background: #444;">
+                <i class="fas fa-arrow-left"></i> Anterior
+            </a>
+            <a href="modulo3.html" class="btn">
+                Siguiente Módulo <i class="fas fa-arrow-right"></i>
+            </a>
+        </nav>
+
+    </div>
+
+</body>
+
+</html>

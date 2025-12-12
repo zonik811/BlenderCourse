@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curso Blender - Día 1: Módulo 4</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <header>
+            <p class="subtitle">DÍA 1 - MÓDULO 4</p>
+            <h1>Modo Objeto y Viewport</h1>
+        </header>
+
+        <section class="intro-section">
+
+            <article class="card">
+                <h2>4. La Ventana al Mundo 3D</h2>
+                <p>
+                    Esta es la vista más importante. Aquí pasaremos el 90% del tiempo. Analicemos sus controles:
+                </p>
+                <br>
+                <img src="../assets/ObjectMode.png" alt="Vista de Object Mode en Blender" class="img-fluid">
+
+                <!-- Color Coded Explanations -->
+                <div class="card highlight-card border-green">
+                    <h3><i class="fas fa-exchange-alt" style="color: #2ecc71;"></i> Modos de Interacción (Verde)</h3>
+                    <p>
+                        Ubicado arriba a la izquierda. Aquí cambias entre lo que "eres" en Blender:
+                    </p>
+                    <ul style="margin-top: 10px; color: var(--text-muted); font-size: 0.95rem;">
+                        <li><strong>Object Mode:</strong> Mueves objetos enteros (como mover una silla de lugar).</li>
+                        <li><strong>Edit Mode:</strong> Modificas la forma interna del objeto (como cortar las patas de
+                            la silla).</li>
+                        <li><strong>Sculpt Mode:</strong> Esculpes como si fuera arcilla.</li>
+                    </ul>
+                </div>
+
+                <div class="card highlight-card border-yellow">
+                    <h3><i class="fas fa-tools" style="color: #f1c40f;"></i> Barra de Herramientas (Amarillo)</h3>
+                    <p>
+                        A la izquierda tienes tus herramientas básicas de manipulación:
+                    </p>
+                    <ul style="margin-top: 10px; color: var(--text-muted); font-size: 0.95rem;">
+                        <li><strong>Select Box:</strong> Para seleccionar objetos.</li>
+                        <li><strong>Cursor:</strong> Posiciona el "Cursor 3D" (donde nacen los nuevos objetos).</li>
+                        <li><strong>Move/Rotate/Scale:</strong> Mover, Rotar y Escalar objetos visualmente.</li>
+                    </ul>
+                </div>
+
+                <div class="card highlight-card border-blue">
+                    <h3><i class="fas fa-compass" style="color: #3498db;"></i> Navegación y Coordenadas (Azul)</h3>
+                    <p>
+                        El "Gizmo" de navegación (la brújula de colores arriba a la derecha):
+                    </p>
+                    <ul style="margin-top: 10px; color: var(--text-muted); font-size: 0.95rem;">
+                        <li><strong>Ejes:</strong> Te dice hacia dónde es "Arriba" (Z), "Adelante" (Y) o "Lado" (X).
+                        </li>
+                        <li><strong>Click y Arrastrar:</strong> Si haces click en él y arrastras, orbitas la vista.</li>
+                        <li><strong>Botones Extra:</strong> La mano (Pan), la lupa (Zoom) y la cámara (Vista de cámara).
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="card highlight-card border-red">
+                    <h3><i class="fas fa-eye" style="color: #e74c3c;"></i> Visualización / Shading (Rojo)</h3>
+                    <p>
+                        Arriba a la derecha, 4 esferas definen cómo ves el mundo:
+                    </p>
+                    <ul style="margin-top: 10px; color: var(--text-muted); font-size: 0.95rem;">
+                        <li><strong>Wireframe:</strong> Ves solo los "alambres" o líneas (Rayos X).</li>
+                        <li><strong>Solid:</strong> Vista gris sólida (la estándar para trabajar rápido).</li>
+                        <li><strong>Material Preview:</strong> Muestra colores y texturas básicas.</li>
+                        <li><strong>Rendered:</strong> Muestra la iluminación real y sombras (puede ser lento).</li>
+                    </ul>
+                </div>
+
+            </article>
+
+            <!-- Default Scene Elements -->
+            <article class="card" style="margin-top: 30px;">
+                <h2>Elementos de la Escena Inicial</h2>
+                <p>
+                    En el centro de la pantalla siempre verás tres "amigos" al crear un archivo nuevo:
+                </p>
+                <div class="split-layout" style="margin-top: 20px; grid-template-columns: 1fr 1fr;">
+                    <div style="display: flex; flex-direction: column; gap: 15px;">
+                        <div class="card" style="border-left: 4px solid #fff;">
+                            <h4><i class="fas fa-cube"></i> El Cubo</h4>
+                            <p style="font-size: 0.9rem;">El objeto geométrico por defecto. La "mascota" no oficial de
+                                Blender que todos borran.</p>
+                        </div>
+                        <div class="card" style="border-left: 4px solid orange;">
+                            <h4><i class="fas fa-lightbulb" style="color: orange;"></i> La Luz (Light)</h4>
+                            <p style="font-size: 0.9rem;">Un punto de luz (Point Light) que ilumina la escena. Sin ella,
+                                el render sería negro total.</p>
+                        </div>
+                        <div class="card" style="border-left: 4px solid hotpink;">
+                            <h4><i class="fas fa-video" style="color: hotpink;"></i> La Cámara</h4>
+                            <p style="font-size: 0.9rem;">Lo que encuadras aquí es lo que saldrá en la imagen final o
+                                video.</p>
+                        </div>
+                    </div>
+                    <div
+                        style="display: flex; align-items: center; justify-content: center; background: rgba(0,0,0,0.2); border-radius: 12px; padding: 20px;">
+                        <i class="fas fa-cubes" style="font-size: 5rem; color: rgba(255,255,255,0.1);"></i>
+                        <p style="position: absolute; text-align: center; color: var(--text-muted);">Referencia visual
+                            en tu pantalla principal</p>
+                    </div>
+                </div>
+            </article>
+
+        </section>
+
+        <nav class="nav-controls" style="justify-content: space-between;">
+            <a href="modulo3.html" class="btn" style="background: #444;">
+                <i class="fas fa-arrow-left"></i> Anterior
+            </a>
+            <a href="modulo5.html" class="btn">
+                Siguiente Módulo <i class="fas fa-arrow-right"></i>
+            </a>
+        </nav>
+
+    </div>
+
+</body>
+
+</html>
